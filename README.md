@@ -1,4 +1,4 @@
-[![Portfolio](https://img.shields.io/badge/Portfolio-38B2AC?style=flat-square&logo=googlechrome&logoColor=white)](https://kimyewon25.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-38B2AC?style=flat-square&logo=googlechrome&logoColor=white)](https://kimyewon25.github.io)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kyw6711@hufs.ac.kr)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ye.onia)
 
