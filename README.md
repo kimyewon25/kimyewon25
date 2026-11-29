@@ -1,32 +1,49 @@
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:amy20060711@gmail.com)](mailto:amy20060711@gmail.com)
+## 김예원 (Yewon Kim)
 
-<h3>Brief</h3>
+**Language × AI × Software Engineering**  
+Exploring the intersection of human language and technology.
 
-- I'm Yewon
-- Studying as a Front-end Engineer
-- Live in South Korea 🇰🇷
-- Hankuk University of Foriegn Studies - Department of ELLT, CES, EDUCATION🏛️ 
+한국외국어대학교에서 **ELLT(English Linguistics & Language Technology)학과**를 전공하고 **컴퓨터공학부** 이중전공 및 교직이수(중등영어 2급) 과정을 함께 밟고 있습니다.  
+언어에 대한 관심에서 출발해 자연어처리(NLP), 음성 AI, 웹 애플리케이션 개발까지 학습 영역을 넓히며 아이디어를 실제 동작하는 소프트웨어로 구현하고 있습니다.
 
-<h3>Career</h3>
+[![Portfolio](https://img.shields.io/badge/Portfolio-kimyewon25.github.io-38B2AC?style=flat-square&logo=googlechrome&logoColor=white)](https://kimyewon25.github.io/portfolio/)
+[![Email](https://img.shields.io/badge/Email-kyw6711%40hufs.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kyw6711@hufs.ac.kr)
+[![Instagram](https://img.shields.io/badge/Instagram-%40ye.onia-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ye.onia)
 
-- <a href="https://github.com/DDD-Community">DDD 8th, 9th, 10th</a> | Front-end 운영진 (21.08 ~ 24.03)
-- <a href="https://github.com/depromeet">디프만 11th</a> | Front-end Developer (22.03 ~ 22.08)
-- <a href="https://github.com/Azure/azure-functions-openapi-extension">OepnSource Contributon 2021</a> `Azure Function OpenAPI Extensions` | Lead mentee (21.08 ~ 21.12)
-- <a href="https://github.com/DDD-6">DDD 6th</a> | Server Developer (21.07 ~ 21.12)
+---
 
-<h3>Language</h3>
+### Tech Stack
 
-- Html, Css, Js
-- Java
-- Python
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-<h3>Certification</h3>
+**Frameworks, Tools & AI**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Speech AI](https://img.shields.io/badge/Wav2Vec2_%26_Transformer-5C6BC0?style=flat-square)
 
-- 네트워크 관리사 2급
-- SQLD
+---
 
+### Projects
 
-<h3>Etc</h3>
+| Project | Domain | Summary |
+| :--- | :--- | :--- |
+| **LOPE** | Speech AI · NLP | 비원어민 영어 학습자를 위한 발음 자동 평가 모델 (`L2-ARCTIC`, `Wav2Vec2`, `Transformer`, `PER`/`CTC` 분석) — **HUFS Lingua Texpo 대상** |
+| **[Moana](https://youtube-pan-web-gray.vercel.app)** | Full-Stack · AI | YouTube API 댓글 수집 및 Gemini 기반 감성 분석·워드클라우드 웹 애플리케이션 (`FastAPI`, `Next.js`) |
+| **Mischief** | Web Frontend | Harry Potter 세계관(*The Marauder's Map*) 모티브 웹사이트 기획 및 구현 (`HTML`, `CSS`, `JavaScript`) |
 
-- 2024 항해커톤 최우수상 - 3팀 프론트엔드 <a href="https://github.com/hanghae-hackathon/Fact-Checker-FE">FactChecker</a> 서비스 개발  (24.05.31 ~ 24.06.01)
-- 경북대 지역 스프린트 해커톤 - 오픈소스 프로젝트팀 멘토
+---
+
+### Activities & Leadership
+
+- **HUFS ELLT 학생회** — 홍보국장 (2년차 활동 · 학과 홍보 콘텐츠 기획 및 부서 운영)
+- **APPLES (언어학/언어공학 학회)** — 2025 운영진 · HUFS Lingua Texpo Innovation Track **대상** 수상
